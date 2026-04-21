@@ -7,7 +7,7 @@ import emailjs from "@emailjs/browser";
 // ─────────────────────────────────────────────────────────
 const EMAILJS_SERVICE_ID  = "service_1rkhnph";   // e.g. "service_abc123"
 const EMAILJS_TEMPLATE_ID = "template_8ahsvcb";  // e.g. "template_xyz456"
-const EMAILJS_PUBLIC_KEY  = "zb3ZXRN9PkT7QPiHk";  
+const EMAILJS_PUBLIC_KEY  = "zb3ZXRN9PkT7QPiHk";  // e.g. "aBcDeFgHiJkLmNop"
 
 // ── CV Data ──────────────────────────────────────────────
 const ME = {
@@ -189,7 +189,7 @@ function Hero() {
           <div>
             <p style={{ fontSize:"clamp(15px,1.8vw,18px)",color:"#A8A6A0",lineHeight:1.75,fontWeight:300,marginBottom:10 }}>{ME.summary}</p>
             <div style={{ display:"flex",gap:8,flexWrap:"wrap" }}>
-              {["React","Redux","TypeScript","Node.js","Express.js","MERN"].map(t => (
+              {["React","Redux","TypeScript","Node.js","MERN"].map(t => (
                 <span key={t} style={{ fontSize:12,color:"#A78BFA",background:"#1A1530",border:"1px solid #2D2550",padding:"3px 10px",borderRadius:4,fontWeight:500 }}>{t}</span>
               ))}
             </div>
@@ -203,6 +203,12 @@ function Hero() {
           <a href="#contact" style={{ padding:"14px 32px",border:"1px solid #2A2A2A",color:"#9E9C96",fontSize:14,fontWeight:400,borderRadius:8,transition:"border-color .2s,color .2s",display:"inline-block" }}
             onMouseEnter={e=>{e.currentTarget.style.borderColor="#555";e.currentTarget.style.color="#E8E6E0";}}
             onMouseLeave={e=>{e.currentTarget.style.borderColor="#2A2A2A";e.currentTarget.style.color="#9E9C96";}}>Say hello</a>
+          <a href="/resume.pdf" download="Sreya_Manoharan_PK_Resume.pdf" style={{background:"linear-gradient(135deg,#A78BFA,#7C3AED)", padding:"14px 32px",border:"1px solid #2A2A2A",color:"#eff1f3",fontSize:14,fontWeight:400,borderRadius:8,transition:"border-color .2s,color .2s",display:"inline-flex",alignItems:"center",gap:8 }}
+            onMouseEnter={e=>{e.currentTarget.style.borderColor="#059669";e.currentTarget.style.color="#ebf2ef";}}
+            onMouseLeave={e=>{e.currentTarget.style.borderColor="#2A2A2A";e.currentTarget.style.color="#e0eef3";}}>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Resume
+          </a>
         </div>
       </div>
 
