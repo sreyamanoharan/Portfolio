@@ -460,7 +460,7 @@ function Contact() {
                 <label style={{ display: "block", fontSize: 10, fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: "#6E6C66", marginBottom: 8 }}>Name</label>
                 <input
                   type="text"
-                  name="from_name"          /* matches {{from_name}} in template */
+                  name="name"               /* matches {{name}} in template */
                   placeholder="Your name"
                   required
                   style={inp}
@@ -473,7 +473,7 @@ function Contact() {
                 <label style={{ display: "block", fontSize: 10, fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: "#6E6C66", marginBottom: 8 }}>Email</label>
                 <input
                   type="email"
-                  name="reply_to"           /* matches {{reply_to}} in template */
+                  name="email"              /* matches {{email}} in template */
                   placeholder="your@email.com"
                   required
                   style={inp}
